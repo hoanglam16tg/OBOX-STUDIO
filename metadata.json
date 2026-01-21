@@ -1,0 +1,5 @@
+{
+  "name": "OBOX STUDIO",
+  "description": "Smart background replacement tool preserving key subjects using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
